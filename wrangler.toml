@@ -1,0 +1,7 @@
+# Cloudflare Pages 配置
+# 部署：npm install && npx wrangler pages deploy . --project-name cn-competition-nav
+# 或直接在控制台的 Workers & Pages 上传 deploy/cn-competition-nav.zip
+
+name = "cn-competition-nav"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "."

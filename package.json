@@ -1,0 +1,18 @@
+{
+  "name": "cn-competition-nav",
+  "version": "1.0.0",
+  "private": true,
+  "description": "中南林业科技大学学科竞赛导航：基于《学科竞赛目录》的竞赛检索、筛选与对比站点（纯静态，可直传 Cloudflare Pages）",
+  "keywords": ["学科竞赛", "竞赛导航", "cloudflare-pages", "static-site"],
+  "license": "MIT",
+  "scripts": {
+    "data": "node scripts/build-data.mjs",
+    "dev": "npx --yes serve . -l 5173",
+    "dev:py": "python -m http.server 5173",
+    "deploy": "wrangler pages deploy . --project-name cn-competition-nav",
+    "deploy:preview": "wrangler pages deploy . --project-name cn-competition-nav --branch preview"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  }
+}
